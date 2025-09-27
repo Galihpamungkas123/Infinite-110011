@@ -1,0 +1,12 @@
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptc/Kavo-UI-Library/main/source.lua"))()
+local Window = Library.CreateLib("GCRLoaderV.1", "Synapse")
+
+local Tab = Window:NewTab("BloxFruit")
+local Section = Tab:NewSection("Test")
+
+Section:NewLabel("Test")
+
+
+Section:NewButton("infyy", "OG", function()
+loadstring(game:HttpGet("https://obj.wearedevs.net/2/scripts/Infinite%20Yield.lua"))()
+end)
